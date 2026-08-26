@@ -69,14 +69,29 @@ This allows the analysis to distinguish between evidence supporting and challeng
 
 ## Power BI
 
+## Power BI
+
 Power BI was used to transform the analytical results into interactive visualizations designed to communicate:
 
+- Case overview
 - Chronological events
 - Evidence
 - Hypotheses
 - Supporting and opposing evidence
 - Geographic information
 - Analytical findings
+
+### Case Overview
+
+![Flight 19 — Case Overview](images/01_expediente.png)
+
+### Hypothesis Analysis
+
+![Flight 19 — Hypothesis Analysis](images/02_analisis_hipotesis.png)
+
+### Timeline Analysis
+
+![Flight 19 — Timeline Analysis](images/03_linea_temporal.png)
 
 ## Analytical Approach
 
