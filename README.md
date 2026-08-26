@@ -46,16 +46,15 @@ The analysis uses SQL techniques including:
 
 - SELECT and filtering
 - Aggregations
-- GROUP BY and HAVING
+- GROUP BY
 - JOINs
-- Subqueries
-- Common Table Expressions (CTEs)
 - Window Functions
 - ROW_NUMBER()
 - RANK()
 - DENSE_RANK()
+- Conditional aggregation with COUNT(*) FILTER
 
-These techniques were used to explore the case, organize evidence, analyze events, and support the evaluation of competing hypotheses.
+These techniques were used to explore the case, organize evidence, analyze events, compare hypotheses, and generate analytical metrics from the relational database.
 
 ## Hypothesis Analysis
 
