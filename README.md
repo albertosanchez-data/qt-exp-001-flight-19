@@ -67,7 +67,6 @@ Each relationship can be classified as:
 
 This allows the analysis to distinguish between evidence supporting and challenging a particular hypothesis.
 
-## Power BI
 
 ## Power BI
 
